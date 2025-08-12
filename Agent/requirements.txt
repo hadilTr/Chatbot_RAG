@@ -1,0 +1,14 @@
+torch 
+easyocr 
+chromadb 
+langchain 
+langchain_openai 
+python-dotenv 
+pymupdf
+scikit-learn
+rank_bm25
+nltk
+langchain-community
+pydantic
+numpy
+langchain-core
